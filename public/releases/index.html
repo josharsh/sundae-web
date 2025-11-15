@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Sundae 1.0.0</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: #334155; line-height: 1.6; }
+        .container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+        .header { text-align: center; margin-bottom: 3rem; }
+        .logo { font-size: 2.5rem; font-weight: bold; color: #f97316; margin-bottom: 1rem; }
+        .version { background: #22c55e; color: white; padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.875rem; margin-bottom: 1rem; }
+        .download-section { background: white; border-radius: 12px; padding: 2rem; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        .download-btn { display: inline-block; background: linear-gradient(to right, #f97316, #dc2626); color: white; padding: 1rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 0.5rem; transition: transform 0.2s; }
+        .download-btn:hover { transform: scale(1.05); }
+        .secondary-btn { background: #6b7280; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; }
+        .feature { text-align: center; padding: 1rem; }
+        .feature-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+        .requirements { background: #f1f5f9; padding: 1.5rem; border-radius: 8px; margin-top: 2rem; }
+        .requirements h3 { margin-bottom: 1rem; }
+        .req-list { list-style: none; }
+        .req-list li { padding: 0.25rem 0; }
+        .req-list li:before { content: "✓ "; color: #22c55e; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🍨 Sundae</div>
+            <div class="version">Version 1.0.0 Available</div>
+            <h1>Transform your voice into any writing style instantly</h1>
+            <p>Free forever • macOS 12.0+ • No signup required</p>
+        </div>
+        
+        <div class="download-section">
+            <h2>Download Sundae</h2>
+            <p>Choose the version for your Mac:</p>
+            
+            <div style="text-align: center; margin: 2rem 0;">
+                <a href="/releases/Sundae-1.0.0-arm64.dmg" class="download-btn">
+                    📥 Download for Apple Silicon
+                    <br><small>84.6 MB</small>
+                </a>
+                
+                <a href="/releases/Sundae-1.0.0-x64.dmg" class="download-btn secondary-btn">
+                    📥 Download for Intel Mac
+                    <br><small>84.5 MB</small>
+                </a>
+                
+            </div>
+            
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>AI Writing Personas</h3>
+                    <p>Custom styles for any situation</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Instant Transform</h3>
+                    <p>Voice to polished text in seconds</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Privacy First</h3>
+                    <p>Your voice stays on your device</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="requirements">
+            <h3>System Requirements</h3>
+            <ul class="req-list">
+                <li>macOS 12.0 (Monterey) or later</li>
+                <li>Apple Silicon (M1/M2/M3) or Intel processor</li>
+                <li>4 GB RAM minimum, 8 GB recommended</li>
+                <li>100 MB free disk space</li>
+                <li>Microphone (built-in or external)</li>
+                <li>Optional: OpenAI API key for AI features</li>
+            </ul>
+        </div>
+        
+        <div style="text-align: center; margin-top: 3rem; color: #6b7280;">
+            <p>Having trouble? <a href="https://sundae.dev/support" style="color: #f97316;">Get support</a></p>
+            <p style="margin-top: 1rem;">Released 2025-07-04</p>
+        </div>
+    </div>
+</body>
+</html>

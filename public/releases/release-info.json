@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "releaseDate": "2025-07-04",
+  "builds": [
+    {
+      "architecture": "arm64",
+      "displayName": "Sundae 1.0.0 for Mac (Apple Silicon)",
+      "filename": "Sundae-1.0.0-arm64.dmg",
+      "size": "84.6 MB",
+      "downloadUrl": "/releases/Sundae-1.0.0-arm64.dmg",
+      "minimumMacOS": "12.0"
+    },
+    {
+      "architecture": "x64",
+      "displayName": "Sundae 1.0.0 for Mac (Intel)",
+      "filename": "Sundae-1.0.0-x64.dmg",
+      "size": "84.5 MB",
+      "downloadUrl": "/releases/Sundae-1.0.0-x64.dmg",
+      "minimumMacOS": "12.0"
+    }
+  ]
+}

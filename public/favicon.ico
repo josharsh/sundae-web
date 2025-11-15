@@ -1,0 +1,15 @@
+<!-- This is a placeholder favicon.ico file. 
+     To create a proper .ico file, you should:
+     1. Convert the favicon.svg to PNG at multiple sizes (16x16, 32x32, 48x48)
+     2. Use a tool like ImageMagick or an online converter to create the .ico file
+     
+     Command example with ImageMagick:
+     convert favicon.svg -resize 16x16 favicon-16.png
+     convert favicon.svg -resize 32x32 favicon-32.png
+     convert favicon.svg -resize 48x48 favicon-48.png
+     convert favicon-16.png favicon-32.png favicon-48.png favicon.ico
+     
+     Or use an online tool like:
+     - https://realfavicongenerator.net/
+     - https://favicon.io/
+-->
